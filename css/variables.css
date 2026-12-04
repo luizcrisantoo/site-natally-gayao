@@ -1,0 +1,9 @@
+/* Paleta da Dra. Natally: vinho da flor da logo */
+:root {
+  --brand: #8c1f4b; --brand-strong: #761a3f; --brand-deep: #5c1432; --gold: #f7e6ea; --accent: #c0849c; --wine: #270915; --wine-deep: #1c060f;
+  --bg-1: #fefafb; --bg-2: #fbf4f6; --bg-3: #f9ebee; --bg-4: #761a3f; --bg-5: #681738; --bg-6: #5c1432; --bg-7: #461026;
+  --text: #2b1b21; --text-muted: #634852; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9eef0; --line: #fbf2f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
